@@ -78,3 +78,10 @@ Urban is already optimised for adding, updating and removing pages, staff, advic
 
 * Reused around the site to save multiple editing locations.
 * Set in the *Data* / *Company* section.
+
+## Doable Ops Workflow Docs
+
+Operational workflow docs for Doable Group website updates:
+
+- `docs/WEB_OPS_WORKFLOW_TIER1.md`
+- `docs/REPO_ANALYSIS_2026-03-19.md`
